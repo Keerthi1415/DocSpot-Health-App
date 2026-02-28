@@ -1,0 +1,10 @@
+node_modules
+.env
+*.js.tmp
+check_db.js
+check_docs.js
+approve_docs.js
+backend/approve.js
+.gemini/
+brain/
+tmp/
